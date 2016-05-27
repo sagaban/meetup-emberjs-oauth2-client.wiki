@@ -1,4 +1,4 @@
-# Welcome to the meetup-emberjs-oauth2-client wiki!
+# EmberJS app with ember-simple-oauth
 
 ## Resoures
 
